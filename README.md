@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Centralized Database Resort
 
 ## Folder layout
@@ -44,3 +45,7 @@ To migrate all rows from the configured local MySQL database, set `DATABASE_URL`
 ## Resort photo moderation
 
 Resort gallery uploads are sent to OpenAI's moderation endpoint and checked with `omni-moderation-latest` before being written to Supabase Storage or added to the customer gallery. Set `OPENAI_API_KEY` in `.env` or Render to enable uploads. If the key is missing, the moderation service is unavailable, or an image is flagged, the upload is rejected. JPG, PNG, and WEBP images up to 8 MB each are supported; GIF uploads are not accepted.
+=======
+# Centralized_Database_Resort_Pansol
+A web-based resort reservation system for selected resorts in Pansol, Laguna. It allows customers to browse resorts, make reservations, upload payment proof, and track bookings. Resort owners and caretakers can manage reservations, payments, and resort information, with descriptive analytics for booking insights.
+>>>>>>> e6a65dd89c2228136c463fbdbba418167a748b5e

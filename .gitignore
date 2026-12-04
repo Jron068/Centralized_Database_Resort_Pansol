@@ -26,3 +26,5 @@ Dump*.sql
 .vercel/
 public/static/uploads/
 static/uploads/
+
+.env
