@@ -28,3 +28,8 @@ public/static/uploads/
 static/uploads/
 
 .env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
